@@ -50,3 +50,13 @@ séparé pour chacun.
 3. **Que se passe-t-il quand on change de champion ?**
    On déplace l'alias vers une autre version et on redémarre l'API. Le code
    de l'API et des applications clientes ne change pas.
+
+## TP5 : Docker et Compose
+- Le conteneur contient le code et le modèle : même résultat partout.
+- Docker Compose lance MLflow et l'API avec une seule commande.
+- Le volume conserve le Registry quand les conteneurs sont supprimés.
+
+## TP6 : CI/CD
+- Le pipeline entraîne le modèle, lance les tests, puis construit l'image.
+- Un test cassé arrête le pipeline : l'image n'est pas construite (needs: tests).
+- La publication sur GHCR n'a lieu que sur la branche develop.
