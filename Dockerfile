@@ -1,6 +1,8 @@
 # 1. Image de base : un Linux minimal avec Python 3.11
 FROM python:3.11-slim
 
+LABEL org.opencontainers.image.source="https://github.com/ayoub-boudhaouia/mlops"
+
 # 2. Dossier de travail dans l'image
 WORKDIR /app
 
